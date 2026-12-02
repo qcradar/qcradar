@@ -1,0 +1,35 @@
+# QCRadar — Open Methodology & Cross-Border Shopping Research
+
+Independent reference tools and transparent measurement specifications for cross-border shopping agents, warehouse quality-check (QC) photo indexing, exchange-rate fee analysis, and international parcel shipping estimation.
+
+- **Official Platform**: [https://qcradar.com](https://qcradar.com/)
+- **Open Methodology & Specs**: [https://qcradar.github.io](https://qcradar.github.io/)
+
+---
+
+## Core Public Tools on QCRadar
+
+| Tool | Purpose | Direct Link |
+|---|---|---|
+| **QC Photo Finder** | Look up community-indexed warehouse inspection photos by Taobao, Weidian, 1688, or shopping-agent link | [qcradar.com/qc](https://qcradar.com/qc) |
+| **Agent Fulfillment Index** | Cohort-based measurement of post-purchase warehouse QC batch turnaround across shopping agents | [qcradar.com/agent-fulfillment](https://qcradar.com/agent-fulfillment) |
+| **Shopping Agent Directory** | Compare 30+ cross-border shopping agents on FX spread, service fees, free storage window, and payment rails | [qcradar.com/platforms](https://qcradar.com/platforms) |
+| **Total Landed Cost Calculator** | Compare combined item FX markup + international freight across agents for a given destination | [qcradar.com/cheapest-shopping-agent](https://qcradar.com/cheapest-shopping-agent) |
+| **International Shipping Estimator** | Calculate actual vs. volumetric parcel weight and compare carrier routes before dispatching | [qcradar.com/shipping-cost](https://qcradar.com/shipping-cost) |
+| **International Parcel Tracker** | Multi-carrier cross-border parcel status lookup and transit milestone timeline | [qcradar.com/track](https://qcradar.com/track) |
+| **QC Finder Browser Extension** | Local-first Chrome & Edge extension for inline QC badges and shipping estimates while browsing | [qcradar.com/extension](https://qcradar.com/extension) |
+
+## Published Specifications & Whitepapers
+
+1. **[Agent Fulfillment Index — Cohort Measurement Methodology](https://qcradar.github.io/fulfillment-methodology.html)**  
+   How post-purchase 20-day warehouse QC arrival rates, P50/P80 lead-time percentiles, perceptual-hash batch deduplication, and collector-uptime safeguards are computed.
+2. **[Exchange Rate Spread & Agent Fee Transparency Framework](https://qcradar.github.io/platform-fee-transparency.html)**  
+   Decomposing effective recharge FX rates against offshore CNY mid-market benchmarks, payment processor fees, and storage policy sentinels.
+3. **[Actual vs. Volumetric Parcel Weight Shipping Model](https://qcradar.github.io/shipping-estimation-model.html)**  
+   How empirical warehouse weight distributions and dimensional divisors determine billable international freight across postal, tax-free, and express lines.
+4. **[QC Finder Extension — Local Link Resolution & Privacy Architecture](https://qcradar.github.io/qc-finder-architecture.html)**  
+   Client-side deep-link normalization across 40+ shopping-agent domains, viewport-only status queries, and Manifest V3 minimal-permission design.
+
+## Data Openness for Shopping Agents
+
+Shopping agents that operate structured warehouse QC endpoints can review integration and transparency criteria at [qcradar.com/for-agents](https://qcradar.com/for-agents) or developer API documentation at [qcradar.com/developers](https://qcradar.com/developers).
