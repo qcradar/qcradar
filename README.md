@@ -1,6 +1,6 @@
 # QCRadar — Open Methodology & Cross-Border Shopping Research
 
-Independent reference tools and transparent measurement specifications for cross-border shopping agents, warehouse quality-check (QC) photo indexing, exchange-rate fee analysis, and international parcel shipping estimation.
+Independent reference tools, open-source utilities, and reproducible datasets for cross-border shopping agents, warehouse quality-check (QC) photo indexing, exchange-rate fee analysis, and international parcel shipping estimation.
 
 - **Official Platform**: [https://qcradar.com](https://qcradar.com/)
 - **Open Methodology & Specs**: [https://qcradar.github.io](https://qcradar.github.io/)
@@ -17,7 +17,12 @@ Independent reference tools and transparent measurement specifications for cross
 | **Total Landed Cost Calculator** | Compare combined item FX markup + international freight across agents for a given destination | [qcradar.com/cheapest-shopping-agent](https://qcradar.com/cheapest-shopping-agent) |
 | **International Shipping Estimator** | Calculate actual vs. volumetric parcel weight and compare carrier routes before dispatching | [qcradar.com/shipping-cost](https://qcradar.com/shipping-cost) |
 | **International Parcel Tracker** | Multi-carrier cross-border parcel status lookup and transit milestone timeline | [qcradar.com/track](https://qcradar.com/track) |
-| **QC Finder Browser Extension** | Local-first Chrome & Edge extension for inline QC badges and shipping estimates while browsing | [qcradar.com/extension](https://qcradar.com/extension) |
+| **QC Finder Browser Extension** | Local-first Chrome, Edge & Firefox extension for inline QC badges and shipping estimates while browsing | [qcradar.com/extension](https://qcradar.com/extension) |
+
+## Open-Source Packages & Public Datasets
+
+- **[china-shopping-link-parser](https://github.com/qcradar/china-shopping-link-parser)** (MIT) — Zero-dependency ESM + TypeScript utility to normalize Taobao, Tmall, Weidian, 1688, and shopping-agent URLs locally.
+- **[shopping-agent-benchmarks](https://github.com/qcradar/shopping-agent-benchmarks)** (CC BY 4.0 / MIT) — Monthly reproducible CSV snapshots of 20-day warehouse QC fulfillment rates and 11-country freight benchmarks.
 
 ## Published Specifications & Whitepapers
 
@@ -29,6 +34,8 @@ Independent reference tools and transparent measurement specifications for cross
    How empirical warehouse weight distributions and dimensional divisors determine billable international freight across postal, tax-free, and express lines.
 4. **[QC Finder Extension — Local Link Resolution & Privacy Architecture](https://qcradar.github.io/qc-finder-architecture.html)**  
    Client-side deep-link normalization across 40+ shopping-agent domains, viewport-only status queries, and Manifest V3 minimal-permission design.
+5. **[Open Benchmarks & Utilities Summary](https://qcradar.github.io/open-benchmarks.html)**  
+   Published December 2026 fulfillment & international freight dataset tables and open-source link-normalization library documentation.
 
 ## Data Openness for Shopping Agents
 
