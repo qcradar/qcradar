@@ -19,10 +19,13 @@ Independent reference tools, open-source utilities, and reproducible datasets fo
 | **International Parcel Tracker** | Multi-carrier cross-border parcel status lookup and transit milestone timeline | [qcradar.com/track](https://qcradar.com/track) |
 | **QC Finder Browser Extension** | Local-first Chrome, Edge & Firefox extension for inline QC badges and shipping estimates while browsing | [qcradar.com/extension](https://qcradar.com/extension) |
 
-## Open-Source Packages & Public Datasets
+## Open-Source Packages, MCP & Public Datasets
 
+- **[qcradar-mcp-server](https://github.com/qcradar/qcradar-mcp-server)** (MIT) — Read-only Model Context Protocol (MCP) server exposing 11-country freight quotes, 20-day QC turnaround metrics, agent FX comparisons, active coupons, and local URL parsing.
 - **[china-shopping-link-parser](https://github.com/qcradar/china-shopping-link-parser)** (MIT) — Zero-dependency ESM + TypeScript utility to normalize Taobao, Tmall, Weidian, 1688, and shopping-agent URLs locally.
-- **[shopping-agent-benchmarks](https://github.com/qcradar/shopping-agent-benchmarks)** (CC BY 4.0 / MIT) — Monthly reproducible CSV snapshots of 20-day warehouse QC fulfillment rates and 11-country freight benchmarks.
+- **[shopping-agent-benchmarks](https://github.com/qcradar/shopping-agent-benchmarks)** (CC BY 4.0 / MIT) — Monthly reproducible CSV snapshots of 20-day warehouse QC fulfillment rates and 11-country freight benchmarks. Also mirrored on [Zenodo (DOI: `10.5281/zenodo.24944148`)](https://zenodo.org/records/24944148), [Kaggle](https://www.kaggle.com/datasets/qcradar/shopping-agent-fulfillment-and-shipping-benchmarks), and [Hugging Face](https://huggingface.co/datasets/qcradar/shopping-agent-benchmarks).
+- **[awesome-shopping-agents](https://github.com/qcradar/awesome-shopping-agents)** (CC BY 4.0) — Vendor-neutral directory of active/paused cross-border shopping agents, freight calculators, and transparency datasets.
+- **Browser Extensions**: [Chrome Web Store](https://chromewebstore.google.com/detail/enoklfaobjnbgmjpkofcpfkdkcfpenne) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/nimijaiopcjkgdaandemhachfngonapa) · [Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/qcradar-qc-finder/)
 
 ## Published Specifications & Whitepapers
 
