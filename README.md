@@ -12,6 +12,7 @@ Independent reference tools, open-source utilities, and reproducible datasets fo
 | Tool | Purpose | Direct Link |
 |---|---|---|
 | **QC Photo Finder** | Look up community-indexed warehouse inspection photos by Taobao, Weidian, 1688, or shopping-agent link | [qcradar.com/qc](https://qcradar.com/qc) |
+| **Shopping Agent Link Converter** | Extract clean raw Weidian, Taobao & 1688 URLs, switch across 40+ shopping agents, and batch-convert links locally | [qcradar.com/link-converter](https://qcradar.com/link-converter) |
 | **Agent Fulfillment Index** | Cohort-based measurement of post-purchase warehouse QC batch turnaround across shopping agents | [qcradar.com/agent-fulfillment](https://qcradar.com/agent-fulfillment) |
 | **Shopping Agent Directory** | Compare 30+ cross-border shopping agents on FX spread, service fees, free storage window, and payment rails | [qcradar.com/platforms](https://qcradar.com/platforms) |
 | **Total Landed Cost Calculator** | Compare combined item FX markup + international freight across agents for a given destination | [qcradar.com/cheapest-shopping-agent](https://qcradar.com/cheapest-shopping-agent) |
