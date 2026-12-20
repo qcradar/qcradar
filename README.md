@@ -14,11 +14,18 @@ Independent reference tools, open-source utilities, and reproducible datasets fo
 | **QC Photo Finder** | Look up community-indexed warehouse inspection photos by Taobao, Weidian, 1688, or shopping-agent link | [qcradar.com/qc](https://qcradar.com/qc) |
 | **Shopping Agent Link Converter** | Extract clean raw Weidian, Taobao & 1688 URLs, switch across 40+ shopping agents, and batch-convert links locally | [qcradar.com/link-converter](https://qcradar.com/link-converter) |
 | **Agent Fulfillment Index** | Cohort-based measurement of post-purchase warehouse QC batch turnaround across shopping agents | [qcradar.com/agent-fulfillment](https://qcradar.com/agent-fulfillment) |
-| **Shopping Agent Directory** | Compare 30+ cross-border shopping agents on FX spread, service fees, free storage window, and payment rails | [qcradar.com/platforms](https://qcradar.com/platforms) |
+| **Verified Agent Spreadsheets** | 47 verified shopping agent profiles combining live QC feeds, 20-day turnaround metrics, 24h shipping snapshots, and FX spreads | [qcradar.com/spreadsheet](https://qcradar.com/spreadsheet) |
+| **Haul Planner & Volumetric Calculator** | Plan multi-item parcel hauls, compare actual vs. volumetric weight across 36 categories, and estimate dispatch costs | [qcradar.com/haul-planner](https://qcradar.com/haul-planner) |
 | **Total Landed Cost Calculator** | Compare combined item FX markup + international freight across agents for a given destination | [qcradar.com/cheapest-shopping-agent](https://qcradar.com/cheapest-shopping-agent) |
 | **International Shipping Estimator** | Calculate actual vs. volumetric parcel weight and compare carrier routes before dispatching | [qcradar.com/shipping-cost](https://qcradar.com/shipping-cost) |
 | **International Parcel Tracker** | Multi-carrier cross-border parcel status lookup and transit milestone timeline | [qcradar.com/track](https://qcradar.com/track) |
 | **QC Finder Browser Extension** | Local-first Chrome, Edge & Firefox extension for inline QC badges and shipping estimates while browsing | [qcradar.com/extension](https://qcradar.com/extension) |
+
+## Featured Live Agent Spreadsheets
+
+Direct links to verified QCRadar agent profiles (full 47-agent hub at [qcradar.com/spreadsheet](https://qcradar.com/spreadsheet)):
+
+[KakoBuy Spreadsheet](https://qcradar.com/kakobuy-spreadsheet) · [OopBuy Spreadsheet](https://qcradar.com/oopbuy-spreadsheet) · [LitBuy Spreadsheet](https://qcradar.com/litbuy-spreadsheet) · [USFans Spreadsheet](https://qcradar.com/usfans-spreadsheet) · [Sugargoo Spreadsheet](https://qcradar.com/sugargoo-spreadsheet) · [Boonbuy Spreadsheet](https://qcradar.com/boonbuy-spreadsheet) · [Lovegobuy Spreadsheet](https://qcradar.com/lovegobuy-spreadsheet) · [Superbuy Spreadsheet](https://qcradar.com/superbuy-spreadsheet)
 
 ## Open-Source Packages, MCP & Public Datasets
 
@@ -41,6 +48,9 @@ Independent reference tools, open-source utilities, and reproducible datasets fo
 5. **[Open Benchmarks & Utilities Summary](https://qcradar.github.io/open-benchmarks.html)**  
    Published December 2026 fulfillment & international freight dataset tables and open-source link-normalization library documentation.
 
+6. **[Verified Shopping Agent Spreadsheets & Live Profile Index](https://qcradar.github.io/agent-spreadsheet-directory.html)**  
+   Direct index of 20 verified agent spreadsheet profiles with observed FX spreads and benchmark notes.
+
 ## Data Openness for Shopping Agents
 
-Shopping agents that operate structured warehouse QC endpoints can review integration and transparency criteria at [qcradar.com/for-agents](https://qcradar.com/for-agents) or developer API documentation at [qcradar.com/developers](https://qcradar.com/developers).
+Shopping agents that operate structured warehouse QC endpoints can review integration and transparency criteria at [qcradar.com/spreadsheet](https://qcradar.com/spreadsheet) or developer API documentation at [qcradar.com/developers](https://qcradar.com/developers).
